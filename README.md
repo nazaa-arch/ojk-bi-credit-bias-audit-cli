@@ -1,5 +1,7 @@
 # AI Credit-Scoring & Bias Audit CLI (OJK/BI Ready)
 
+[![CI](https://github.com/nazaa-arch/ojk-bi-credit-bias-audit-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/ojk-bi-credit-bias-audit-cli/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 CLI Python **zero-dependency** untuk mengaudit model credit scoring tabular terhadap keadilan demografis (*fairness*), bias algoritmik, dan keterjelasan (*explainability*) sebagai persiapan kepatuhan tata kelola AI di sektor keuangan (OJK/BI).
 
 ## Fitur Utama / Key Features
